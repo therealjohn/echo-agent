@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/microsoft/AgentSchema/refs/heads/main/schemas/v1.0/ContainerAgent.yaml
+
+kind: hosted
+name: echo-agent
+description: |
+    This sample demonstrates how to create a custom AI agent that echoes user input. It is useful for testing, debugging, and learning how to build custom agents.
+metadata:
+    tags:
+        - AI Agent Hosting
+        - Azure AI AgentServer
+        - Custom Agent Implementation
+        - Microsoft Agent Framework
+protocols:
+    - protocol: responses
+      version: v1
+environment_variables:
+    - name: AZURE_AI_PROJECT_ENDPOINT
+      value: ${AZURE_AI_PROJECT_ENDPOINT}
